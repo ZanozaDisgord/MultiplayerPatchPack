@@ -1,0 +1,12 @@
+<Defs>
+  <GenStepDef>
+    <defName>RMA_Ruins</defName>
+    <order>751</order>
+    <genStep Class="GenStep_ScatterRuinsSimple">
+      <allowInWaterBiome>false</allowInWaterBiome>
+      <countPer10kCellsRange>1~2</countPer10kCellsRange>
+      <canBeOnEdge>true</canBeOnEdge>
+      <ignoreUsedRects>true</ignoreUsedRects>
+    </genStep>
+  </GenStepDef>
+</Defs>

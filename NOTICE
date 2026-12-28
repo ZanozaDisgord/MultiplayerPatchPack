@@ -1,0 +1,12 @@
+RimWorld Multiplayer Patch Pack
+Copyright (c) 2026 ZanozaDisgord
+
+The timed autosave patch originated in No Timed Autosave by foxsg.
+This project is an unofficial add-on for RimWorld and Colony Together.
+
+RimworldMultiplayer.Api.v11.dll is distributed in the installable ZIP under
+the MIT license in Licenses/RimworldMultiplayer.Api-MIT.txt.
+Source: https://github.com/General1337/RimworldMP-Compatibility
+
+RimWorld, Harmony, Colony Together, Isekai, Mana Odyssey, and Prepare Carefully
+Expanded remain separate projects. Install those dependencies individually.

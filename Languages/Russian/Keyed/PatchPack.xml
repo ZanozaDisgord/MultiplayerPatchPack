@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MPP_Settings>Сборник патчей Multiplayer</MPP_Settings>
+  <MPP_DisableTimedAutosave>Отключить таймер автосохранения у хоста</MPP_DisableTimedAutosave>
+  <MPP_DisableTimedAutosaveTip>Настройка действует, когда вы ведёте сетевую сессию.</MPP_DisableTimedAutosaveTip>
+</LanguageData>

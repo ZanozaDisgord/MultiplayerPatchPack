@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RMA_Setting>Abandoned colonies can be entered</RMA_Setting>
+  <RMA_SettingDesc>When a colony leaves a home map, the map stays. Any other colony can enter it, take things, or settle there if it has no home. Only the host can change this. Maps already left in place stay even if the setting is turned off.</RMA_SettingDesc>
+  <RMA_HostOnly>Only the host can change this setting.</RMA_HostOnly>
+  <RMA_Settle>Settle</RMA_Settle>
+  <RMA_Settling>Settling {0}</RMA_Settling>
+  <RMA_AlreadyHasHome>This colony already has a home.</RMA_AlreadyHasHome>
+  <RMA_SettlementLimit>The settlement limit has been reached.</RMA_SettlementLimit>
+  <RMA_CannotSettle>This colony cannot settle here.</RMA_CannotSettle>
+  <RMA_Inspect>Abandoned colony. The map is still here.</RMA_Inspect>
+  <RMA_Visit>Enter ruins</RMA_Visit>
+  <RMA_RestoreFailed>Could not restore the ruins. The caravan stayed on the tile. Try entering again.</RMA_RestoreFailed>
+</LanguageData>
+

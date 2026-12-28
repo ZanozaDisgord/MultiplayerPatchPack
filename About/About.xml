@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Сборник патчей Multiplayer</name>
+  <author>ZanozaDisgord</author>
+  <packageId>zanozadisgord.mapsimlod</packageId>
+  <modVersion>8.0.0</modVersion>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>rimworld.multiplayer</packageId>
+      <displayName>Rimworld Multiplayer</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3825809806</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>rimworld.multiplayer</li>
+    <li>jellycreative.isekaileveling</li>
+    <li>jellycreative.amanaodyssey</li>
+    <li>poupun.isekaidungeonsaddon</li>
+    <li>poupun.isekaicreaturesaddon</li>
+    <li>poupun.guildfactionaddon</li>
+    <li>vengie.edbpreparecarefullyexpanded</li>
+    <li>rimworldmultiplayer.edbpreparecarefully</li>
+  </loadAfter>
+  <loadBefore>
+    <li>zanozadisgord.manaspeedometer</li>
+    <li>zanozadisgord.extraname</li>
+  </loadBefore>
+  <incompatibleWith>
+    <li>rimworldmultiplayer.abandoned</li>
+    <li>zanozadisgord.rimparallel</li>
+    <li>rimworldmultiplayer.offlinepause</li>
+    <li>rimworldmultiplayer.quests</li>
+    <li>foxsg.notimedautosave</li>
+    <li>isekaidungeons.multiplayer</li>
+    <li>zanozadisgord.manaodyssey.clockfix</li>
+    <li>zanozadisgord.preparecarefullypresetmp</li>
+  </incompatibleWith>
+  <description>Карты и руины Multiplayer, подготовка снимков, пауза отключившейся колонии, личные квесты и настройка таймера автосохранения хоста. Патчи Isekai Dungeons, Mana Odyssey и Prepare Carefully Expanded подключаются при наличии соответствующего мода. Установите одинаковую сборку хосту и гостям. Этот пакет заменяет MapSimLod и перечисленные в документации отдельные патчи.</description>
+</ModMetaData>

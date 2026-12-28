@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RMA_Setting>Можно заходить в заброшенные колонии</RMA_Setting>
+  <RMA_SettingDesc>Когда колония покидает домашнюю карту, карта остаётся. Любая другая колония может войти, забрать вещи или снова поселиться, если у неё нет дома. Меняет настройку только хост. Уже сохранённые заброшенные карты не стираются, если настройку выключить.</RMA_SettingDesc>
+  <RMA_HostOnly>Эту настройку может менять только хост.</RMA_HostOnly>
+  <RMA_Settle>Поселиться</RMA_Settle>
+  <RMA_Settling>Поселение в {0}</RMA_Settling>
+  <RMA_AlreadyHasHome>У этой колонии уже есть дом.</RMA_AlreadyHasHome>
+  <RMA_SettlementLimit>Достигнут предел числа поселений.</RMA_SettlementLimit>
+  <RMA_CannotSettle>Эта колония не может здесь поселиться.</RMA_CannotSettle>
+  <RMA_Inspect>Заброшенная колония. Карта на месте.</RMA_Inspect>
+  <RMA_Visit>Войти в руины</RMA_Visit>
+  <RMA_RestoreFailed>Не удалось восстановить руины. Караван остался на клетке. Повторите вход.</RMA_RestoreFailed>
+</LanguageData>
+

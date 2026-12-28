@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MPP_Settings>Multiplayer Patch Pack</MPP_Settings>
+  <MPP_DisableTimedAutosave>Disable the host's automatic save timer</MPP_DisableTimedAutosave>
+  <MPP_DisableTimedAutosaveTip>This setting applies while you host a Multiplayer session.</MPP_DisableTimedAutosaveTip>
+</LanguageData>
